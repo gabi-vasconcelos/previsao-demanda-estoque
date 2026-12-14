@@ -1,0 +1,2 @@
+# Opcional: só para o resumo escrito por IA (Claude). Sem isso, o resumo é montado por regras.
+anthropic>=0.40
